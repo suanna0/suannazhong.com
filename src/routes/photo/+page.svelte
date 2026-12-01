@@ -76,9 +76,6 @@
 <svelte:window on:keydown={handleKeydown} />
 
 <h1>Photography</h1>
-<h3>
-    2024-Present
-</h3>
 
 <div class="photo_grid">
     {#each columns as column}

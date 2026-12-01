@@ -42,8 +42,9 @@
     <div class="about_columns">
         <div>
             <p>
-                Hi there! I'm Suanna (pronounced Sue-Anne-Uh), a recent graduate
-                of Carnegie Mellon University, where I earned a 
+                Hi there! I'm Suanna (pronounced Sue-Anne-Uh), an artist and creative 
+                technologist based in San Francisco, CA. I graduated from
+                Carnegie Mellon University, where I earned a 
                 Bachelors of Computer Science and Art. I love working on 
                 projects that reveal the unexpected ways these two disciplines 
                 inform each other. 

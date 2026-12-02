@@ -52,9 +52,9 @@
                 In my leisure time, I like knitting, cafe hopping, and going on 
                 long walks in nature. 
                 <br /><br />
-                <a target="_blank" href="https://www.instagram.com/suannazhong">Instagram</a> ·
+                <!-- <a target="_blank" href="https://www.instagram.com/suannazhong">Instagram</a> ·
                 <a target="_blank" href="https://drive.google.com/file/d/16YUwSvg2jbRhK_6A26VwUBfKZ4M2E9Y8/view">Resume</a>
-                <br /><br />
+                <br /><br /> -->
                 suannaz [at] alumni [dot] cmu [dot] edu
             </p>
             <h2>Selected Clients:</h2>

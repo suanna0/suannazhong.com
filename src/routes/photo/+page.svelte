@@ -16,6 +16,7 @@
         { alt: "Luke", src: "https://de1wwae7728z6.cloudfront.net/images/commercial/08.jpg" },
         { alt: "Bloom by Brooke Schwartz", src: "https://de1wwae7728z6.cloudfront.net/images/commercial/09.jpg" },
         { alt: "The Wedding by Nicole Siyao Huang", src: "https://de1wwae7728z6.cloudfront.net/images/commercial/10.jpg" }
+        { alt: "Leko", src: "https://de1wwae7728z6.cloudfront.net/images/commercial/11.jpg" }
     ];
 
     let columnCount = 3;

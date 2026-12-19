@@ -43,11 +43,14 @@
         <div>
             <p>
                 Hi there! I'm Suanna (pronounced Sue-Anne-Uh), an artist and creative 
-                technologist based in San Francisco, CA. I graduated from
-                Carnegie Mellon University, where I earned a 
+                technologist based in San Francisco, CA. I used to do design in the 
+                music industry and now I work as a software engineer. In May 2026, 
+                I graduated from Carnegie Mellon University, where I earned a 
                 Bachelors of Computer Science and Art. I love working on 
                 projects that reveal the unexpected ways these two disciplines 
-                inform each other. 
+                inform each other. That might look like building custom tools for artists,
+                creating paintings that examine the labor behind computer programming,
+                or doing ML research on how frontier models perform on creative tasks. 
                 <br /><br />
                 In my leisure time, I like knitting, cafe hopping, and going on 
                 long walks in nature. 
